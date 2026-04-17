@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    display: flex;  
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.small {
+    background-color: grey;
+    color: black;
+    border: 1px solid black;
+    text-align: center;
+    width: calc(50% - 20px);    
+    padding: 20px;
+}
+
+.big {
+    width: calc(100% - 20px);
+}
+
+@media (max-width: 1024px) {
+    .small {
+        width: calc(100% - 20px);
+    }
+    
+}
